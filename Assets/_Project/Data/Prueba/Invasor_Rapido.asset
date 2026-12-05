@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5dfdb6cc046419f8cde5256656bdc53, type: 3}
+  m_Name: Invasor_Rapido
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  displayName: "Invasor r\xE1pido (prueba)"
+  prefab: {fileID: 4443092434202734350, guid: 8eb839c06d1538b4dbbd8ca4e51ff145, type: 3}
+  maxHealth: 10
+  speed: 1.6
+  damageToBody: 1
+  energyReward: 5

@@ -62,7 +62,8 @@ Este archivo le da a Claude Code el contexto completo del proyecto. Léelo enter
 - En cada sprite: **Filter Mode = Point (no filter)** y **Compression = None**.
 - Todos los sprites con el **mismo Pixels Per Unit**.
 - **Pixel Perfect Camera** en la cámara principal, configurada con ese PPU y la resolución de referencia.
-- **Por definir con el equipo:** tamaño de la casilla (16×16 o 32×32), PPU, resolución de referencia y orientación de la pantalla (probablemente horizontal). Si no están definidos cuando los necesites, pregúntale a Alan.
+- **Decidido:** casillas de **32×32 px**, **PPU 32** (1 casilla = 1 unidad de Unity), resolución de referencia **640×360** y pantalla **horizontal**. Se eligió 32 porque el tileset del equipo ya está hecho a ese tamaño.
+- `Assets/_Project/Scripts/Editor/PixelArtImportSettings.cs` aplica solo Point, sin compresión y PPU 32 a toda imagen dentro de `Assets/_Project/Art/`. Para cortar una hoja de sprites: Sprite Mode = Multiple > Apply > Sprite Editor > Slice.
 
 ### Paquetes
 
@@ -96,7 +97,7 @@ Mejorar y vender defensas, varios niveles, menú principal y selección de nivel
 
 ## 6. Arquitectura sugerida
 
-Es una propuesta. Coméntala con Alan antes de crear la estructura.
+Esta estructura ya está creada (ver sección 8).
 
 ```
 Assets/_Project/
@@ -130,5 +131,32 @@ Assets/_Project/
 
 ## 8. Estado actual del proyecto
 
-- Proyecto recién creado con la plantilla Universal 2D. Todavía no hay scripts del juego.
-- El equipo de arte ya tiene sprites de los invasores, diseños de las defensas y tilesets, pero aún no están en el proyecto.
+Los cimientos de la programación ya funcionan con placeholders (cuadros de colores). Lo siguiente es meter el arte real.
+
+### Cómo probarlo
+1. Menú **No More Intruders > Crear nivel de prueba**. Genera la escena `Assets/_Project/Scenes/Prueba_Generada.unity` con mapa, camino, sistemas e interfaz, y la agrega al Build Profile.
+2. Play: elegir una defensa abajo a la izquierda, tocar una casilla rosa y darle "Iniciar oleada".
+- La herramienta se puede volver a ejecutar: reemplaza la escena, pero **no sobrescribe** los datos que ya existan en `Data/Prueba` (los cambios del equipo se conservan).
+- Los placeholders viven en `Art/Placeholders`, `Prefabs/Placeholders` y `Data/Prueba`.
+
+### Scripts (`Assets/_Project/Scripts/`)
+- **Core:** `GameManager` (estado: preparación, oleada, victoria, derrota; inicia oleadas; reinicia el nivel), `EnergyBank` (energía), `BodyHealth` (salud del cuerpo). Avisan cambios con eventos C#.
+- **Map:** `EnemyPath` (los hijos del objeto son los waypoints, en orden), `GridPlacement` (casilla construible = tiene tile en el Tilemap "Construible", no tiene tile en "Camino" y no está ocupada).
+- **Enemies:** `Enemy` (vida, energía al morir, daño al cuerpo al llegar; lista estática `Enemy.Active`), `EnemyMovement` (sigue los waypoints), `WaveSpawner` (crea los invasores de un `WaveData` con una corrutina).
+- **Towers:** `Tower` (ataca al invasor más avanzado dentro de su rango), `Projectile` (teledirigido, sin física), `TowerPlacer` (cobra energía y coloca la defensa en la casilla).
+- **Input:** `PointerInput` (toque o clic con el Input System; ignora toques sobre la interfaz).
+- **UI:** `HUD`, `TowerMenu` (un botón por defensa y botón de oleada), `EducationCard` (pausa el juego la primera vez que se coloca cada defensa), `EndScreen` (victoria o derrota y Reintentar). Usan `UnityEngine.UI.Text` por ahora.
+- **Data:** `EnemyData`, `TowerData` (incluye el texto de la tarjeta educativa), `WaveData` (grupos de invasores), `LevelData` (energía inicial, salud y oleadas). Todos se crean con clic derecho > Create > No More Intruders.
+- **Editor:** `TestLevelBuilder` (el menú de arriba) y `PixelArtImportSettings`.
+
+### Arte del equipo (en `Assets/_Project/Art/`, sin usar todavía)
+- `Enemigos/`: hojas de sprites de *P. aeruginosa*, ébola, neumonía (neumococo), priones y estreptococos. Son pequeños (5–10 px).
+- `Defensas/Defensas.png`: 5 diseños de defensas (sin nombres todavía).
+- `UI/Otros.png`: botones (play, X, pausa, engrane, flecha), cápsulas y cruz.
+- `Fondos/`: tile de fondo y tile base. El tileset completo es un Rule Tile que viene en `Tilemap1.unitypackage` (en la carpeta de arte del equipo, no en el repo); se importa con Assets > Import Package > Custom Package.
+
+### Siguientes pasos
+1. Meter el arte: cortar sprites, pintar el mapa con el Rule Tile, cambiar los placeholders por los sprites reales y animaciones.
+2. Contenido: nombres y estadísticas reales, textos educativos revisados y oleadas de un nivel completo.
+3. Compilar para Android y probar en un celular.
+4. Si sobra tiempo: mejorar/vender, menú principal, sonido, más niveles, object pooling.
