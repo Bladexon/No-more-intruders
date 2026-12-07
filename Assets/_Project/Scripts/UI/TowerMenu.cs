@@ -30,8 +30,19 @@ public class TowerMenu : MonoBehaviour
             if (data == null) continue; // casilla vacía en la lista del Inspector
             Button b = Instantiate(buttonTemplate, buttonTemplate.transform.parent);
             b.gameObject.SetActive(true);
-            b.GetComponentInChildren<Text>().text = $"{data.displayName}\n{data.cost}";
-            if (data.icon != null) b.image.sprite = data.icon;
+            // Si el botón tiene un hijo "Icono", el dibujo va ahí y el texto solo muestra el costo.
+            Transform iconChild = b.transform.Find("Icono");
+            Text label = b.GetComponentInChildren<Text>();
+            if (iconChild != null && data.icon != null)
+            {
+                iconChild.GetComponent<Image>().sprite = data.icon;
+                label.text = data.cost.ToString();
+            }
+            else
+            {
+                label.text = $"{data.displayName}\n{data.cost}";
+                if (data.icon != null) b.image.sprite = data.icon;
+            }
             TowerData captured = data; // copia local para que cada botón recuerde su defensa
             b.onClick.AddListener(() => placer.Select(captured));
             buttons[data] = b;

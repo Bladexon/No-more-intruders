@@ -58,7 +58,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -128,19 +128,19 @@ TextureImporter:
       name: Defensas_0
       rect:
         serializedVersion: 2
-        x: 18
-        y: 18
-        width: 28
-        height: 28
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 64cd71b8e43b72f10800000000000000
+      spriteID: a26f434c8a52c05003e5af6b6507b549
       internalID: 2244960089189899334
       vertices: []
       indices: 
@@ -150,19 +150,19 @@ TextureImporter:
       name: Defensas_1
       rect:
         serializedVersion: 2
-        x: 85
-        y: 21
-        width: 22
-        height: 36
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 728cd42ccf4adec80800000000000000
+      spriteID: 5568f1bf0be80ef382171e958274ff32
       internalID: -8291789933420623833
       vertices: []
       indices: 
@@ -172,19 +172,19 @@ TextureImporter:
       name: Defensas_2
       rect:
         serializedVersion: 2
-        x: 149
-        y: 21
-        width: 22
-        height: 32
+        x: 128
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8bde5b565510e12d0800000000000000
+      spriteID: ddfacab82638994a4ecbbfa64aec8ad8
       internalID: -3306203610153095752
       vertices: []
       indices: 
@@ -194,19 +194,19 @@ TextureImporter:
       name: Defensas_3
       rect:
         serializedVersion: 2
-        x: 208
-        y: 25
-        width: 32
-        height: 27
+        x: 192
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2d69408606daf5950800000000000000
+      spriteID: cb88d7f9dc81b2da3289b459fb290444
       internalID: 6440056621736695506
       vertices: []
       indices: 
@@ -216,19 +216,19 @@ TextureImporter:
       name: Defensas_4
       rect:
         serializedVersion: 2
-        x: 276
-        y: 26
-        width: 24
-        height: 37
+        x: 256
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1ff849ef9abf44cb0800000000000000
+      spriteID: 6ec1372c362d1ceb03e872386b2d5853
       internalID: -4880499388623581199
       vertices: []
       indices: 
@@ -247,7 +247,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Defensas_0: 2244960089189899334
+      Defensas_1: -8291789933420623833
+      Defensas_2: -3306203610153095752
+      Defensas_3: 6440056621736695506
+      Defensas_4: -4880499388623581199
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

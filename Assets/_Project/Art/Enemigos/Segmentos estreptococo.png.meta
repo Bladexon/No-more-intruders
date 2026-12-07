@@ -3,23 +3,23 @@ guid: 7b751b3bba6e7dd4c89d55e2718facf1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3904073133357240975
-    second: Segmentos estreptococo_0
+      213: -5062946113168494208
+    second: Estreptococo_0_0
   - first:
-      213: 7397020170052766889
-    second: Segmentos estreptococo_1
+      213: 5699148377400521218
+    second: Estreptococo_0_1
   - first:
-      213: 3861356899182529883
-    second: Segmentos estreptococo_2
+      213: 6358761858759262725
+    second: Estreptococo_1_0
   - first:
-      213: 7708385179564055125
-    second: Segmentos estreptococo_3
+      213: -5396218476173221783
+    second: Estreptococo_1_1
   - first:
-      213: 4890887576549138156
-    second: Segmentos estreptococo_4
+      213: 399372966635584566
+    second: Estreptococo_2_0
   - first:
-      213: -4361876925810186873
-    second: Segmentos estreptococo_5
+      213: 7827711154096032367
+    second: Estreptococo_2_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -61,7 +61,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -128,133 +128,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Segmentos estreptococo_0
+      name: Estreptococo_0_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 154
-        width: 12
-        height: 12
+        x: 0
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 17d681d7b22f1d9c0800000000000000
-      internalID: -3904073133357240975
+      spriteID: 880a2131d49cb6b78294adf9aba3d18f
+      internalID: -5062946113168494208
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Segmentos estreptococo_1
+      name: Estreptococo_0_1
       rect:
         serializedVersion: 2
-        x: 90
-        y: 154
-        width: 12
-        height: 12
+        x: 64
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9ac056057ae77a660800000000000000
-      internalID: 7397020170052766889
+      spriteID: 231bdfbb45753b0847a4ee7e0f1f926a
+      internalID: 5699148377400521218
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Segmentos estreptococo_2
+      name: Estreptococo_1_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 88
-        width: 12
-        height: 16
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b5d47c634ab469530800000000000000
-      internalID: 3861356899182529883
+      spriteID: 43e3944e2909fc7e43c7eb3021f7ecba
+      internalID: 6358761858759262725
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Segmentos estreptococo_3
+      name: Estreptococo_1_1
       rect:
         serializedVersion: 2
-        x: 90
-        y: 88
-        width: 12
-        height: 16
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 55a1dc3ea7fa9fa60800000000000000
-      internalID: 7708385179564055125
+      spriteID: 9c15c24350b096afc1efeff702a13b1c
+      internalID: -5396218476173221783
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Segmentos estreptococo_4
+      name: Estreptococo_2_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 25
-        width: 12
-        height: 14
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cee159c765cefd340800000000000000
-      internalID: 4890887576549138156
+      spriteID: a0365a0ee1ba53517784e70bfed2fc28
+      internalID: 399372966635584566
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Segmentos estreptococo_5
+      name: Estreptococo_2_1
       rect:
         serializedVersion: 2
-        x: 90
-        y: 25
-        width: 12
-        height: 14
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7856c13db008773c0800000000000000
-      internalID: -4361876925810186873
+      spriteID: 7df5d377a05dab48abb601f13710eb83
+      internalID: 7827711154096032367
       vertices: []
       indices: 
       edges: []
@@ -272,7 +272,13 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Estreptococo_0_0: -5062946113168494208
+      Estreptococo_0_1: 5699148377400521218
+      Estreptococo_1_0: 6358761858759262725
+      Estreptococo_1_1: -5396218476173221783
+      Estreptococo_2_0: 399372966635584566
+      Estreptococo_2_1: 7827711154096032367
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

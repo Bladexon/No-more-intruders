@@ -3,35 +3,35 @@ guid: 23711db0b632f3444b66f564318b6011
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 566814423777163458
-    second: Ebola_0
+      213: -5502996394401272974
+    second: Ebola_0_0
   - first:
-      213: -7955456799815398037
-    second: Ebola_1
+      213: 3809413386912939360
+    second: Ebola_0_1
   - first:
-      213: -8133163330790907627
-    second: Ebola_2
+      213: -852706020643430202
+    second: Ebola_0_2
   - first:
-      213: 7911801691008398537
-    second: Ebola_3
+      213: -8155996139346421416
+    second: Ebola_1_0
   - first:
-      213: 9004401404920561114
-    second: Ebola_4
+      213: 6797118060411514667
+    second: Ebola_1_1
   - first:
-      213: 5623919928519627094
-    second: Ebola_5
+      213: 466089748250416939
+    second: Ebola_1_2
   - first:
-      213: 2253712552774112591
-    second: Ebola_6
+      213: 4485854720906578135
+    second: Ebola_1_3
   - first:
-      213: -6924353794453771435
-    second: Ebola_7
+      213: -8051756416449961174
+    second: Ebola_1_4
   - first:
-      213: 9091296716518019269
-    second: Ebola_8
+      213: 731023428797890471
+    second: Ebola_2_0
   - first:
-      213: 6394595565211711680
-    second: Ebola_9
+      213: 5686215469922631925
+    second: Ebola_2_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -73,7 +73,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -140,221 +140,221 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Ebola_0
+      name: Ebola_0_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 155
-        width: 12
-        height: 10
+        x: 0
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2c83ece17babdd700800000000000000
-      internalID: 566814423777163458
+      spriteID: 4e5ef4cbc663432b3b68d8aa0e6549d8
+      internalID: -5502996394401272974
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_1
+      name: Ebola_0_1
       rect:
         serializedVersion: 2
-        x: 90
-        y: 155
-        width: 12
-        height: 10
+        x: 64
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b6d890db03a889190800000000000000
-      internalID: -7955456799815398037
+      spriteID: 90e52d11ed1f22043782f459e2c81e59
+      internalID: 3809413386912939360
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_2
+      name: Ebola_0_2
       rect:
         serializedVersion: 2
-        x: 154
-        y: 154
-        width: 12
-        height: 11
+        x: 128
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 511a9ffba03312f80800000000000000
-      internalID: -8133163330790907627
+      spriteID: ab0eae4d82b2a015798011fc876792eb
+      internalID: -852706020643430202
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_3
+      name: Ebola_1_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 88
-        width: 12
-        height: 13
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9c4f3ed28bd5ccd60800000000000000
-      internalID: 7911801691008398537
+      spriteID: 224cb26ce1febe3dd0a2fc822abba486
+      internalID: -8155996139346421416
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_4
+      name: Ebola_1_1
       rect:
         serializedVersion: 2
-        x: 90
-        y: 87
-        width: 12
-        height: 14
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: add7153de5f06fc70800000000000000
-      internalID: 9004401404920561114
+      spriteID: 4088b92247a95ad75258a2d1aafd5220
+      internalID: 6797118060411514667
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_5
+      name: Ebola_1_2
       rect:
         serializedVersion: 2
-        x: 154
-        y: 85
-        width: 12
-        height: 16
+        x: 128
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 65117a0d06d2c0e40800000000000000
-      internalID: 5623919928519627094
+      spriteID: bfb2da98f47846438f91552708126a7e
+      internalID: 466089748250416939
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_6
+      name: Ebola_1_3
       rect:
         serializedVersion: 2
-        x: 218
-        y: 84
-        width: 12
-        height: 17
+        x: 192
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f4590f540abc64f10800000000000000
-      internalID: 2253712552774112591
+      spriteID: c956e9459f21147281b7c3af98e155d3
+      internalID: 4485854720906578135
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_7
+      name: Ebola_1_4
       rect:
         serializedVersion: 2
-        x: 282
-        y: 83
-        width: 12
-        height: 18
+        x: 256
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 55b647629e0c7ef90800000000000000
-      internalID: -6924353794453771435
+      spriteID: 2692f5ab0e12f36932c3fca35b057ca9
+      internalID: -8051756416449961174
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_8
+      name: Ebola_2_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 24
-        width: 12
-        height: 16
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5c05bb72236ca2e70800000000000000
-      internalID: 9091296716518019269
+      spriteID: f4c1e111a4f4f69945077d9b6fe65eeb
+      internalID: 731023428797890471
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ebola_9
+      name: Ebola_2_1
       rect:
         serializedVersion: 2
-        x: 90
-        y: 22
-        width: 12
-        height: 20
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0c87bba59ca2eb850800000000000000
-      internalID: 6394595565211711680
+      spriteID: b6fcd571a25370126f03e1467546ec51
+      internalID: 5686215469922631925
       vertices: []
       indices: 
       edges: []
@@ -372,7 +372,17 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Ebola_0_0: -5502996394401272974
+      Ebola_0_1: 3809413386912939360
+      Ebola_0_2: -852706020643430202
+      Ebola_1_0: -8155996139346421416
+      Ebola_1_1: 6797118060411514667
+      Ebola_1_2: 466089748250416939
+      Ebola_1_3: 4485854720906578135
+      Ebola_1_4: -8051756416449961174
+      Ebola_2_0: 731023428797890471
+      Ebola_2_1: 5686215469922631925
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

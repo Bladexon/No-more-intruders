@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5dfdb6cc046419f8cde5256656bdc53, type: 3}
+  m_Name: Invasor_Ebola
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  displayName: "Virus del \xE9bola"
+  prefab: {fileID: 7993652829452289781, guid: 15348ea71cf0f3241bf54043d75f65f4, type: 3}
+  maxHealth: 9
+  speed: 2.1
+  damageToBody: 2
+  energyReward: 6

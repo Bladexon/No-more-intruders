@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43497429e4a641329ef0137e6a0db937, type: 3}
+  m_Name: Nivel01
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  displayName: "Nivel 1: vaso sangu\xEDneo"
+  startingEnergy: 120
+  bodyHealth: 20
+  waves:
+  - {fileID: 11400000, guid: b520713f4e1e15c4887205f08cffd418, type: 2}
+  - {fileID: 11400000, guid: 505e019fc9adae14782dc91cbd5f0fa3, type: 2}
+  - {fileID: 11400000, guid: db18d19887a58e2459647fce798f4c36, type: 2}
+  - {fileID: 11400000, guid: 371dc544f2ec8e04fa87cca601c2004d, type: 2}
+  - {fileID: 11400000, guid: 8f2fd4a18544eb14391f49723321eb43, type: 2}
