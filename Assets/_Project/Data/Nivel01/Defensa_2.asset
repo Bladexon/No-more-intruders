@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0d2dec9ea414687b1f91124e47a2e0b, type: 3}
+  m_Name: Defensa_2
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  displayName: Defensa 2
+  icon: {fileID: -8291789933420623833, guid: 11f6e4f7ba20f894293bf1747d927130, type: 3}
+  prefab: {fileID: 4012869388382161907, guid: 34020797a5ded9c409d4b58220c287c9, type: 3}
+  cost: 30
+  range: 3
+  fireRate: 1
+  damage: 5
+  projectilePrefab: {fileID: 2892211471423939289, guid: 1ffe490d359c1fd41b03e9dc13352bf4, type: 3}
+  projectileSpeed: 8
+  cardTitle: Defensa 2 (texto provisional)
+  cardText: "Aqu\xED va una explicaci\xF3n breve y correcta de qu\xE9 hace esta c\xE9lula
+    o mecanismo en el cuerpo humano."
+  cardImage: {fileID: 0}

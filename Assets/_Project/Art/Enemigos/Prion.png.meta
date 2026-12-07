@@ -3,14 +3,14 @@ guid: d416866264444a04bacfdccff8988a2c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6241463461976207096
-    second: Prion_0
+      213: 8620102151037711942
+    second: Prion_0_0
   - first:
-      213: 7431081802985878543
-    second: Prion_1
+      213: -3516966858926078256
+    second: Prion_0_1
   - first:
-      213: 3712583350424191458
-    second: Prion_2
+      213: 4823021215386341913
+    second: Prion_0_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +52,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -119,67 +119,67 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Prion_0
+      name: Prion_0_0
       rect:
         serializedVersion: 2
-        x: 23
-        y: 11
-        width: 16
-        height: 45
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8feeba133f12e9650800000000000000
-      internalID: 6241463461976207096
+      spriteID: c5cbbe214d310aa121e69f712e4b5469
+      internalID: 8620102151037711942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Prion_1
+      name: Prion_0_1
       rect:
         serializedVersion: 2
-        x: 87
-        y: 12
-        width: 16
-        height: 45
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f04b7db3781802760800000000000000
-      internalID: 7431081802985878543
+      spriteID: a9598d6d76dfad65d0fdbb38ba1337c4
+      internalID: -3516966858926078256
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Prion_2
+      name: Prion_0_2
       rect:
         serializedVersion: 2
-        x: 151
-        y: 11
-        width: 16
-        height: 46
+        x: 128
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2e1401913eeb58330800000000000000
-      internalID: 3712583350424191458
+      spriteID: 8726b9511b5fe2ec6699ccba8160c3cb
+      internalID: 4823021215386341913
       vertices: []
       indices: 
       edges: []
@@ -197,7 +197,10 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Prion_0_0: 8620102151037711942
+      Prion_0_1: -3516966858926078256
+      Prion_0_2: 4823021215386341913
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

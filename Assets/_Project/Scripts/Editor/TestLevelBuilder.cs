@@ -137,34 +137,57 @@ public static class TestLevelBuilder
         AssetDatabase.SaveAssets();
 
         // 5. Escena
-        BuildScene();
+        BuildScene(new SceneSpec
+        {
+            scenePath = ScenePath,
+            levelPath = DataDir + "/Nivel_Prueba.asset",
+            towerPaths = new[] { DataDir + "/Defensa_A.asset", DataDir + "/Defensa_B.asset" },
+            groundTilePaths = new[] { TileDir + "/Suelo.asset" },
+            pathTilePath = TileDir + "/Camino.asset",
+        });
+        AskToAddSceneToBuild(ScenePath);
+    }
 
-        if (EditorUtility.DisplayDialog("Nivel de prueba creado",
-                "Escena guardada en " + ScenePath + ".\n\n¿Agregarla a la lista de escenas del Build Profile? " +
+    // Lo que necesita BuildScene. Son rutas (no referencias) porque al crear la escena nueva
+    // Unity descarga de memoria los assets que nadie usa y las referencias quedarían vacías.
+    public class SceneSpec
+    {
+        public string scenePath;
+        public string levelPath;
+        public string[] towerPaths;
+        public string[] groundTilePaths;   // si hay varios, se alternan para dar variedad
+        public string pathTilePath;        // puede ser un Tile normal o un Rule Tile
+        public string uiSheetPath;         // opcional: hoja con los sprites de botones (Otros.png)
+        public Color backgroundColor = new Color32(40, 10, 15, 255);
+    }
+
+    public static void AskToAddSceneToBuild(string scenePath)
+    {
+        if (EditorUtility.DisplayDialog("Escena creada",
+                "Escena guardada en " + scenePath + ".\n\n¿Agregarla a la lista de escenas del Build Profile? " +
                 "Hace falta para que funcione el botón Reintentar.", "Sí, agregar", "No"))
         {
-            AddSceneToBuild(ScenePath);
+            AddSceneToBuild(scenePath);
         }
     }
 
     // ---------- Escena ----------
 
-    private static void BuildScene()
+    public static void BuildScene(SceneSpec spec)
     {
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
 
         // Al crear una escena nueva, Unity descarga de memoria los assets que nadie usa,
-        // y las referencias que teníamos quedan vacías. Por eso los volvemos a cargar desde disco aquí.
-        LevelData level = AssetDatabase.LoadAssetAtPath<LevelData>(DataDir + "/Nivel_Prueba.asset");
-        var towers = new List<TowerData>
-        {
-            AssetDatabase.LoadAssetAtPath<TowerData>(DataDir + "/Defensa_A.asset"),
-            AssetDatabase.LoadAssetAtPath<TowerData>(DataDir + "/Defensa_B.asset"),
-        };
-        Tile groundTile = AssetDatabase.LoadAssetAtPath<Tile>(TileDir + "/Suelo.asset");
-        Tile pathTile = AssetDatabase.LoadAssetAtPath<Tile>(TileDir + "/Camino.asset");
-        if (level == null || towers.Contains(null) || groundTile == null || pathTile == null)
-            Debug.LogError("Nivel de prueba: no se encontró algún asset en " + DataDir + " o " + TileDir);
+        // y las referencias que teníamos quedan vacías. Por eso los cargamos desde disco aquí.
+        LevelData level = AssetDatabase.LoadAssetAtPath<LevelData>(spec.levelPath);
+        var towers = new List<TowerData>();
+        foreach (string t in spec.towerPaths) towers.Add(AssetDatabase.LoadAssetAtPath<TowerData>(t));
+        var groundTiles = new List<TileBase>();
+        foreach (string g in spec.groundTilePaths) groundTiles.Add(AssetDatabase.LoadAssetAtPath<TileBase>(g));
+        TileBase pathTile = AssetDatabase.LoadAssetAtPath<TileBase>(spec.pathTilePath);
+        Dictionary<string, Sprite> ui = spec.uiSheetPath != null ? LoadSprites(spec.uiSheetPath) : null;
+        if (level == null || towers.Contains(null) || groundTiles.Contains(null) || pathTile == null)
+            Debug.LogError("BuildScene: no se encontró algún asset (nivel, defensas o tiles). Revisa las rutas.");
 
         // Cámara ortográfica centrada en el mapa, con Pixel Perfect Camera.
         var camGo = new GameObject("Main Camera") { tag = "MainCamera" };
@@ -173,7 +196,7 @@ public static class TestLevelBuilder
         cam.orthographic = true;
         cam.orthographicSize = MapHeight / 2f;
         cam.clearFlags = CameraClearFlags.SolidColor;
-        cam.backgroundColor = new Color32(40, 10, 15, 255);
+        cam.backgroundColor = spec.backgroundColor;
         var ppc = camGo.AddComponent<PixelPerfectCamera>();
         ppc.assetsPPU = Px;
         ppc.refResolutionX = 640;
@@ -197,10 +220,10 @@ public static class TestLevelBuilder
         Tilemap path = CreateTilemap(gridGo.transform, "Camino", 1);
         for (int x = 0; x < MapWidth; x++)
             for (int y = 0; y < MapHeight; y++)
-                ground.SetTile(new Vector3Int(x, y, 0), groundTile);
+                ground.SetTile(new Vector3Int(x, y, 0), groundTiles[(x * 7 + y * 13) % groundTiles.Count]);
         for (int i = 1; i < PathCorners.Length; i++)
             PaintLine(path, pathTile, PathCorners[i - 1], PathCorners[i]);
-        Debug.Log($"Nivel de prueba: {ground.GetUsedTilesCount()} tipo(s) de tile en Construible, {path.GetUsedTilesCount()} en Camino.");
+        Debug.Log($"Escena: {ground.GetUsedTilesCount()} tipo(s) de tile en Construible, {path.GetUsedTilesCount()} en Camino.");
 
         var grid = gridGo.AddComponent<GridPlacement>();
         Set(grid, "buildableTilemap", ground);
@@ -241,14 +264,14 @@ public static class TestLevelBuilder
         Set(input, "placer", placer);
 
         // Interfaz
-        BuildUI(placer, towers);
+        BuildUI(placer, towers, ui);
 
         var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
         EditorSceneManager.MarkSceneDirty(scene);
-        EditorSceneManager.SaveScene(scene, ScenePath);
+        EditorSceneManager.SaveScene(scene, spec.scenePath);
     }
 
-    private static void BuildUI(TowerPlacer placer, List<TowerData> towers)
+    private static void BuildUI(TowerPlacer placer, List<TowerData> towers, Dictionary<string, Sprite> ui)
     {
         var esGo = new GameObject("EventSystem");
         esGo.AddComponent<EventSystem>();
@@ -277,9 +300,30 @@ public static class TestLevelBuilder
         layout.spacing = 20;
         layout.childControlWidth = false; layout.childControlHeight = false;
         layout.childForceExpandWidth = false; layout.childForceExpandHeight = false;
-        Button template = NewButton("BotonDefensa_Plantilla", menuGo.transform, "Defensa\n0", new Vector2(240, 160), 34);
+        Button template;
+        Button startWave;
+        if (ui == null)
+        {
+            template = NewButton("BotonDefensa_Plantilla", menuGo.transform, "Defensa\n0", new Vector2(240, 160), 34);
+            startWave = NewButton("BotonIniciarOleada", root, "Iniciar oleada", new Vector2(360, 140), 40);
+        }
+        else
+        {
+            // Con arte: fondo de botón del equipo, un hijo "Icono" con el dibujo de la defensa y el costo abajo.
+            template = NewButton("BotonDefensa_Plantilla", menuGo.transform, "0", new Vector2(170, 170), 34);
+            template.image.sprite = Get(ui, "Boton_Grande");
+            var icon = NewUI("Icono", template.transform, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, 10), new Vector2(150, 150), new Vector2(0.5f, 0.5f));
+            var iconImage = icon.AddComponent<Image>();
+            iconImage.preserveAspect = true;
+            iconImage.raycastTarget = false;
+            Text cost = template.GetComponentInChildren<Text>();
+            cost.alignment = TextAnchor.LowerCenter;
+            cost.color = Color.white;
+            cost.transform.SetAsLastSibling(); // el texto encima del icono
 
-        Button startWave = NewButton("BotonIniciarOleada", root, "Iniciar oleada", new Vector2(360, 140), 40);
+            startWave = NewButton("BotonIniciarOleada", root, "", new Vector2(170, 170), 34);
+            startWave.image.sprite = Get(ui, "Boton_Play");
+        }
         SetAnchors(startWave.GetComponent<RectTransform>(), new Vector2(1, 0), new Vector2(-30, 30), new Vector2(1, 0));
 
         var menu = menuGo.AddComponent<TowerMenu>();
@@ -327,6 +371,23 @@ public static class TestLevelBuilder
     }
 
     // ---------- Ayudantes de UI ----------
+
+    // Todos los sprites de una hoja cortada, por nombre.
+    public static Dictionary<string, Sprite> LoadSprites(string sheetPath)
+    {
+        var dict = new Dictionary<string, Sprite>();
+        foreach (Object o in AssetDatabase.LoadAllAssetsAtPath(sheetPath))
+            if (o is Sprite sp) dict[sp.name] = sp;
+        if (dict.Count == 0) Debug.LogError("No hay sprites en " + sheetPath + " (¿está cortada en Sprite Mode = Multiple?)");
+        return dict;
+    }
+
+    public static Sprite Get(Dictionary<string, Sprite> sprites, string name)
+    {
+        if (sprites.TryGetValue(name, out Sprite sp)) return sp;
+        Debug.LogError("No se encontró el sprite '" + name + "'");
+        return null;
+    }
 
     private static Font DefaultFont => Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
 
@@ -416,7 +477,7 @@ public static class TestLevelBuilder
     }
 
     // Carga el asset si ya existe (para no borrar cambios del equipo) o lo crea.
-    private static T LoadOrCreate<T>(string path, System.Func<T> create) where T : Object
+    public static T LoadOrCreate<T>(string path, System.Func<T> create) where T : Object
     {
         T existing = AssetDatabase.LoadAssetAtPath<T>(path);
         if (existing != null) return existing;
@@ -480,7 +541,7 @@ public static class TestLevelBuilder
         return AssetDatabase.LoadAssetAtPath<Sprite>(path);
     }
 
-    private static void EnsureFolder(string path)
+    public static void EnsureFolder(string path)
     {
         if (AssetDatabase.IsValidFolder(path)) return;
         string parent = System.IO.Path.GetDirectoryName(path).Replace('\\', '/');
@@ -489,7 +550,7 @@ public static class TestLevelBuilder
     }
 
     // Asigna un campo [SerializeField] privado, como si lo arrastráramos en el Inspector.
-    private static void Set(Object target, string field, Object value)
+    public static void Set(Object target, string field, Object value)
     {
         var so = new SerializedObject(target);
         SerializedProperty p = so.FindProperty(field);
@@ -502,7 +563,7 @@ public static class TestLevelBuilder
         so.ApplyModifiedPropertiesWithoutUndo();
     }
 
-    private static void AddSceneToBuild(string path)
+    public static void AddSceneToBuild(string path)
     {
         var scenes = new List<EditorBuildSettingsScene>(EditorBuildSettings.scenes);
         if (scenes.Exists(s => s.path == path)) return;

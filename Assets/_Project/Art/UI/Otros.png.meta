@@ -3,35 +3,44 @@ guid: 931b40b3a9822a14181ecac22af9cb6a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4906048501715298715
-    second: Otros_0
+      213: 3025174874359724229
+    second: Proyectil_1
   - first:
-      213: -3295984621289102474
-    second: Otros_1
+      213: -2173045259299008908
+    second: Proyectil_2
   - first:
-      213: -1368450911126722935
-    second: Otros_2
+      213: -9037223269476501685
+    second: Capsula_Roja
   - first:
-      213: 5851409616907803116
-    second: Otros_3
+      213: 579282364906045912
+    second: Capsula_Azul
   - first:
-      213: -6550865506701314334
-    second: Otros_4
+      213: -3693405259870193516
+    second: Capsula_Verde
   - first:
-      213: 3853036626032279078
-    second: Otros_5
+      213: -5836014208093580971
+    second: Cruz
   - first:
-      213: 3146522483052337835
-    second: Otros_6
+      213: -7284295056602554411
+    second: Boton_Chico
   - first:
-      213: 8450987205544902992
-    second: Otros_7
+      213: 4924525550716325882
+    second: Boton_Grande
   - first:
-      213: -1454334542832134746
-    second: Otros_8
+      213: 2084622361908127813
+    second: Boton_Flecha
   - first:
-      213: -5181631971695046639
-    second: Otros_9
+      213: 4828256858656381514
+    second: Boton_Play
+  - first:
+      213: 2842168241973673512
+    second: Boton_X
+  - first:
+      213: -7101561907388572303
+    second: Boton_Pausa
+  - first:
+      213: 6354019907404597042
+    second: Boton_Ajustes
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -73,7 +82,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -140,221 +149,287 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Otros_0
+      name: Proyectil_1
       rect:
         serializedVersion: 2
-        x: 12
-        y: 106
-        width: 8
-        height: 12
+        x: 0
+        y: 96
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5661c6c81e63aebb0800000000000000
-      internalID: -4906048501715298715
+      spriteID: f775d1ad7c00c0cb7d5f695495aa7f3e
+      internalID: 3025174874359724229
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_1
+      name: Proyectil_2
       rect:
         serializedVersion: 2
-        x: 43
-        y: 104
-        width: 10
-        height: 16
+        x: 32
+        y: 96
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 673a9e6237f4242d0800000000000000
-      internalID: -3295984621289102474
+      spriteID: 0f2ec6feadb461c62926ec819d0b2552
+      internalID: -2173045259299008908
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_2
+      name: Capsula_Roja
       rect:
         serializedVersion: 2
-        x: 2
-        y: 71
-        width: 28
-        height: 18
+        x: 0
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9866bbd8529420de0800000000000000
-      internalID: -1368450911126722935
+      spriteID: 0937fb4935e51027ead509b554383beb
+      internalID: -9037223269476501685
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_3
+      name: Capsula_Azul
       rect:
         serializedVersion: 2
-        x: 34
-        y: 71
-        width: 28
-        height: 18
+        x: 32
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ce918136b02643150800000000000000
-      internalID: 5851409616907803116
+      spriteID: 815a8de91d4824a57899d20918c8bc82
+      internalID: 579282364906045912
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_4
+      name: Capsula_Verde
       rect:
         serializedVersion: 2
-        x: 66
-        y: 71
-        width: 28
-        height: 18
+        x: 64
+        y: 64
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2e675b59786a615a0800000000000000
-      internalID: -6550865506701314334
+      spriteID: 2970e1b2993879413026435c5bbb33de
+      internalID: -3693405259870193516
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_5
+      name: Cruz
       rect:
         serializedVersion: 2
-        x: 1
-        y: 31
-        width: 30
-        height: 30
+        x: 0
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 62e3939a56cb87530800000000000000
-      internalID: 3853036626032279078
+      spriteID: 28c599f3a8034177ba0577de288c0df7
+      internalID: -5836014208093580971
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_6
+      name: Boton_Chico
       rect:
         serializedVersion: 2
-        x: 31
+        x: 0
         y: 0
-        width: 34
-        height: 33
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: baa5d100781baab20800000000000000
-      internalID: 3146522483052337835
+      spriteID: 05b952c44d884d054cceda89972869fe
+      internalID: -7284295056602554411
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_7
+      name: Boton_Grande
       rect:
         serializedVersion: 2
-        x: 95
+        x: 32
         y: 0
-        width: 129
-        height: 33
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 05100e39610f74570800000000000000
-      internalID: 8450987205544902992
+      spriteID: a538882bff4aed043f18625322f65524
+      internalID: 4924525550716325882
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_8
+      name: Boton_Flecha
       rect:
         serializedVersion: 2
-        x: 6
-        y: 6
-        width: 20
-        height: 20
+        x: 64
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6a519ed407a21dbe0800000000000000
-      internalID: -1454334542832134746
+      spriteID: 2858aa5032f201509eb31edf2093a4d8
+      internalID: 2084622361908127813
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Otros_9
+      name: Boton_Play
       rect:
         serializedVersion: 2
-        x: 70
-        y: 6
-        width: 20
-        height: 20
+        x: 96
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1105f4adc252718b0800000000000000
-      internalID: -5181631971695046639
+      spriteID: f3e7b6d5c40e7f6422fc413bc719fbb3
+      internalID: 4828256858656381514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_X
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fd68ba3eeb89df2206d1c4dfd76161
+      internalID: 2842168241973673512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Pausa
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecfcfaa177084ffdc17bdd061a9ad65
+      internalID: -7101561907388572303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boton_Ajustes
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6395b239c5af687eec3dc8dabd7972b
+      internalID: 6354019907404597042
       vertices: []
       indices: 
       edges: []
@@ -372,7 +447,20 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Boton_Ajustes: 6354019907404597042
+      Boton_Chico: -7284295056602554411
+      Boton_Flecha: 2084622361908127813
+      Boton_Grande: 4924525550716325882
+      Boton_Pausa: -7101561907388572303
+      Boton_Play: 4828256858656381514
+      Boton_X: 2842168241973673512
+      Capsula_Azul: 579282364906045912
+      Capsula_Roja: -9037223269476501685
+      Capsula_Verde: -3693405259870193516
+      Cruz: -5836014208093580971
+      Proyectil_1: 3025174874359724229
+      Proyectil_2: -2173045259299008908
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

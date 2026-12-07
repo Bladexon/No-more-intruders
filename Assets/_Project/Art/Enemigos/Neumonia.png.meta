@@ -3,26 +3,26 @@ guid: be852589e3cc7074ba7c3020c4241aee
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8207534830206572152
-    second: Neumonia_0
+      213: 3371600688159460939
+    second: Neumococo_0_0
   - first:
-      213: -4044324353345805482
-    second: Neumonia_1
+      213: 1228617511871906478
+    second: Neumococo_0_1
   - first:
-      213: -6050622842003480856
-    second: Neumonia_2
+      213: 318051200250353893
+    second: Neumococo_0_2
   - first:
-      213: -2714311643419936931
-    second: Neumonia_3
+      213: -7648946949366232873
+    second: Neumococo_0_3
   - first:
-      213: -956893911368001285
-    second: Neumonia_4
+      213: 2262053846621766226
+    second: Neumococo_1_0
   - first:
-      213: -7658362106536542606
-    second: Neumonia_5
+      213: -7008133128050693911
+    second: Neumococo_1_1
   - first:
-      213: 2716093903932716159
-    second: Neumonia_6
+      213: -6438152638721641947
+    second: Neumococo_1_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -64,7 +64,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -131,155 +131,155 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Neumonia_0
+      name: Neumococo_0_0
       rect:
         serializedVersion: 2
-        x: 20
-        y: 85
-        width: 21
-        height: 22
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 876db14517507e170800000000000000
-      internalID: 8207534830206572152
+      spriteID: 24f5f8f25fafa9081050b9014c34052b
+      internalID: 3371600688159460939
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Neumonia_1
+      name: Neumococo_0_1
       rect:
         serializedVersion: 2
-        x: 86
-        y: 86
-        width: 21
-        height: 21
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 653ac5aad6cafd7c0800000000000000
-      internalID: -4044324353345805482
+      spriteID: 189849f8091f0a83d542f357fbea2122
+      internalID: 1228617511871906478
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Neumonia_2
+      name: Neumococo_0_2
       rect:
         serializedVersion: 2
-        x: 151
-        y: 86
-        width: 21
-        height: 21
+        x: 128
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ee9480359ed70ca0800000000000000
-      internalID: -6050622842003480856
+      spriteID: d73bb596b94007cdce38a670d6a5c98c
+      internalID: 318051200250353893
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Neumonia_3
+      name: Neumococo_0_3
       rect:
         serializedVersion: 2
-        x: 214
-        y: 84
-        width: 21
-        height: 21
+        x: 192
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d577f3cf0f3d45ad0800000000000000
-      internalID: -2714311643419936931
+      spriteID: 48179644cce992e804866f4213647687
+      internalID: -7648946949366232873
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Neumonia_4
+      name: Neumococo_1_0
       rect:
         serializedVersion: 2
-        x: 22
-        y: 22
-        width: 21
-        height: 21
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bf81d25be0e68b2f0800000000000000
-      internalID: -956893911368001285
+      spriteID: b04c90377c1b0f9880c90f860fd82eba
+      internalID: 2262053846621766226
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Neumonia_5
+      name: Neumococo_1_1
       rect:
         serializedVersion: 2
-        x: 85
-        y: 21
-        width: 23
-        height: 22
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 27eb3966d3808b590800000000000000
-      internalID: -7658362106536542606
+      spriteID: da6688e1cbf480af30bc4ea29e20f6ea
+      internalID: -7008133128050693911
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Neumonia_6
+      name: Neumococo_1_2
       rect:
         serializedVersion: 2
-        x: 147
-        y: 22
-        width: 26
-        height: 19
+        x: 128
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f747380e30181b520800000000000000
-      internalID: 2716093903932716159
+      spriteID: 9da518a66d5476ce0195dd5d933d9ef1
+      internalID: -6438152638721641947
       vertices: []
       indices: 
       edges: []
@@ -297,7 +297,14 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Neumococo_0_0: 3371600688159460939
+      Neumococo_0_1: 1228617511871906478
+      Neumococo_0_2: 318051200250353893
+      Neumococo_0_3: -7648946949366232873
+      Neumococo_1_0: 2262053846621766226
+      Neumococo_1_1: -7008133128050693911
+      Neumococo_1_2: -6438152638721641947
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -139,6 +139,13 @@ Los cimientos de la programación ya funcionan con placeholders (cuadros de colo
 - La herramienta se puede volver a ejecutar: reemplaza la escena, pero **no sobrescribe** los datos que ya existan en `Data/Prueba` (los cambios del equipo se conservan).
 - Los placeholders viven en `Art/Placeholders`, `Prefabs/Placeholders` y `Data/Prueba`.
 
+### Nivel con arte
+- Menú **No More Intruders > Crear Nivel 01 con arte** (`Editor/ArtLevelBuilder.cs`): crea prefabs en `Prefabs/Invasores`, `Prefabs/Defensas` y `Prefabs/Otros`, datos en `Data/Nivel01` (5 patógenos, 5 defensas, 5 oleadas, valores provisionales) y la escena `Scenes/Nivel01.unity`. Al re-ejecutarlo se regeneran los prefabs, pero no se sobrescriben los datos.
+- Las hojas ya están cortadas en cuadrícula: invasores y defensas en celdas de 64×64, `Otros.png` y `Tile fondo.png` en 32×32, con pivote al centro. Nombres: `Prion_fila_columna`, `Defensas_0..4`, `Boton_Play`, `Proyectil_1`, etc. La animación de cada invasor usa la fila 0.
+- Tileset: el Rule Tile del equipo está en `Art/Tiles/Tilesetter` y se usa para el camino; `Fondo_0/1` para las casillas construibles.
+- `SpriteAnimator` (Core): animación cuadro por cuadro sin Animator.
+- `Tower` tiene **Aim Mode**: `Flip` (espejo hacia el objetivo, por defecto, para dibujos de frente), `Rotate` (gira hacia el objetivo, para dibujos vistos desde arriba) o `None`.
+
 ### Scripts (`Assets/_Project/Scripts/`)
 - **Core:** `GameManager` (estado: preparación, oleada, victoria, derrota; inicia oleadas; reinicia el nivel), `EnergyBank` (energía), `BodyHealth` (salud del cuerpo). Avisan cambios con eventos C#.
 - **Map:** `EnemyPath` (los hijos del objeto son los waypoints, en orden), `GridPlacement` (casilla construible = tiene tile en el Tilemap "Construible", no tiene tile en "Camino" y no está ocupada).
@@ -149,14 +156,14 @@ Los cimientos de la programación ya funcionan con placeholders (cuadros de colo
 - **Data:** `EnemyData`, `TowerData` (incluye el texto de la tarjeta educativa), `WaveData` (grupos de invasores), `LevelData` (energía inicial, salud y oleadas). Todos se crean con clic derecho > Create > No More Intruders.
 - **Editor:** `TestLevelBuilder` (el menú de arriba) y `PixelArtImportSettings`.
 
-### Arte del equipo (en `Assets/_Project/Art/`, sin usar todavía)
+### Arte del equipo (en `Assets/_Project/Art/`)
 - `Enemigos/`: hojas de sprites de *P. aeruginosa*, ébola, neumonía (neumococo), priones y estreptococos. Son pequeños (5–10 px).
 - `Defensas/Defensas.png`: 5 diseños de defensas (sin nombres todavía).
 - `UI/Otros.png`: botones (play, X, pausa, engrane, flecha), cápsulas y cruz.
 - `Fondos/`: tile de fondo y tile base. El tileset completo es un Rule Tile que viene en `Tilemap1.unitypackage` (en la carpeta de arte del equipo, no en el repo); se importa con Assets > Import Package > Custom Package.
 
 ### Siguientes pasos
-1. Meter el arte: cortar sprites, pintar el mapa con el Rule Tile, cambiar los placeholders por los sprites reales y animaciones.
+1. Pulir el arte: revisar tamaños de invasores (son pequeños), animaciones extra (otras filas) y diseño del mapa.
 2. Contenido: nombres y estadísticas reales, textos educativos revisados y oleadas de un nivel completo.
 3. Compilar para Android y probar en un celular.
 4. Si sobra tiempo: mejorar/vender, menú principal, sonido, más niveles, object pooling.
